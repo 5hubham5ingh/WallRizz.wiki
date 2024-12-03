@@ -1,5 +1,4 @@
-# Extension
-Extensions may be acquired through either of the following two methods:
+Extensions can be acquired through either of the following two methods:
 - Download Pre-written extensions.
 - Write your own extensions.
   
