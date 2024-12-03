@@ -13,12 +13,12 @@ Contributions are always welcome! Feel free to submit a pull request to improve 
 
 - **Directory Structure:**  
   - **Theme Extensions:**  
-    Theme-related extensions should be placed in the [themeExtensionScripts](https://github.com/5hubham5ingh/WallWiz/tree/dev/themeExtensionScripts) directory.  
+    Theme-related extensions should be placed in the [themeExtensionScripts](https://github.com/5hubham5ingh/WallWiz/tree/main/themeExtensionScripts) directory.  
     These scripts are responsible for generating and applying application's theme.
     Example: `kittyTerminalEmulator_material_theme@5hubham5ingh.js`
     
   - **Wallpaper Handler Scripts:**  
-    Wallpaper daemon handler scripts should go in the [wallpaperDaemonHandlerScripts](https://github.com/5hubham5ingh/WallWiz/tree/dev/wallpaperDaemonHandlerScripts) directory.  
+    Wallpaper daemon handler scripts should go in the [wallpaperDaemonHandlerScripts](https://github.com/5hubham5ingh/WallWiz/tree/main/wallpaperDaemonHandlerScripts) directory.  
     These scripts manage the handling of wallpaper-related tasks, such as changing wallpapers or managing their configurations.  
     Example: `swww@5hubham5ingh.js`
 
@@ -36,7 +36,7 @@ Contributions are always welcome! Feel free to submit a pull request to improve 
   */
   ```
 - **Script Guidelines:**  
-  For details on how to write and structure your extension scripts, including the required functions and example implementations, please refer to the [Extension Writing Guide](https://github.com/5hubham5ingh/WallWiz/blob/dev/docs/Extensions.md#custom-user-defined-extensions).
+  For details on how to write and structure your extension scripts, including the required functions and example implementations, please refer to the [Extension Writing Guide](https://github.com/5hubham5ingh/WallWiz/wiki/Extensions#2-user-defined-extensions).
 
 ---
 
