@@ -1,4 +1,6 @@
-# Installation
+There are currently two ways of installing WallWiz:
+- Download pre-built binary.
+- Build from source.
 
 ## Option 1: Download Executable
 
