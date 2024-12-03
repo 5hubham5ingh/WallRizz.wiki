@@ -1,5 +1,3 @@
-# Setup  
-
 Refer to [Installation](https://github.com/5hubham5ingh/WallWiz/wiki/Installation) and [Extension](https://github.com/5hubham5ingh/WallWiz/wiki/Extensions) for instructions on installing WallWiz and obtaining the required extensions.  
 
 - Launch Kitty with remote control enabled, as this is necessary for fullscreen image previews and terminal auto-scaling to fit all images.  
