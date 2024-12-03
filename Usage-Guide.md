@@ -1,5 +1,3 @@
-# Usage Guide  
-
 WallWiz is a versatile wallpaper manager with a variety of options for customizing your desktop's appearance. Below is a detailed guide to its usage, along with examples to help you get started.  
 
 ## Command-Line Options  
