@@ -1,5 +1,3 @@
-# Color
-
 ## JavaScript color tooling 
 
 Color is a small, fast library for color manipulation and conversion in JavaScript. It allows many forms of input, while providing color conversions and other color utility functions.  
