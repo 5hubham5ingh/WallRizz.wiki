@@ -102,7 +102,7 @@ Ensure the following dependencies are installed on your system:
 
 After completing these steps, WallWiz will be successfully installed.  
 
-For additional setup and usage instructions, refer to the [Setup Guide](https://github.com/5hubham5ingh/WallWiz/blob/dev/docs/Setup.md) and [Usage Guide](https://github.com/5hubham5ingh/WallWiz/blob/dev/docs/Usage.md).  
+For additional setup and usage instructions, refer to the [Setup Guide](https://github.com/5hubham5ingh/WallWiz/wiki/Setup) and [Usage Guide](https://github.com/5hubham5ingh/WallWiz/wiki/Usage).  
 
 ### Notes
 
