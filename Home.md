@@ -12,8 +12,10 @@ WallWiz (wallpaper wizard) is terminal based wallpaper and system theme manager 
 **[<kbd> <br> Install <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/Installation)** 
 **[<kbd> <br> Setup <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/Setup)** 
 **[<kbd> <br> Usage <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/Usage)** 
-**[<kbd> <br> Extensions <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/Extensions)**
-**[<kbd> <br> Wallpapers <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/Contribution#wallpaper-repositories)** 
+**[<kbd> <br> Extensions <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/Extensions)** 
+
+**[<kbd> <br> Wallpapers <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/Contribution#wallpaper-repositories)**
+**[<kbd> <br> Contribution <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/blob/dev/docs/Contribution.md)** 
 
 ---
 
@@ -40,12 +42,3 @@ https://github.com/user-attachments/assets/26a494b5-0457-4bbf-b44e-c1f34410b3f2
 # Thanks
 - [ctn-malone](https://github.com/ctn-malone/qjs-ext-lib) for QuickJs extension.
 - [Brian Grinstead](https://github.com/bgrins/TinyColor) for tinycolor.js
-  
-<br>
-
-<div align = center >
-  
----
-  
-**[<kbd> <br> Contribution <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/blob/dev/docs/Contribution.md)** 
-</div>
