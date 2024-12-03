@@ -1,6 +1,6 @@
 # Setup  
 
-Refer to [Installation](https://github.com/5hubham5ingh/WallWiz/blob/dev/docs/Installation.md) and [Extension](https://github.com/5hubham5ingh/WallWiz/blob/dev/docs/Extensions.md) for instructions on installing WallWiz and obtaining the required extensions.  
+Refer to [Installation](https://github.com/5hubham5ingh/WallWiz/wiki/Installation) and [Extension](https://github.com/5hubham5ingh/WallWiz/wiki/Extensions) for instructions on installing WallWiz and obtaining the required extensions.  
 
 - Launch Kitty with remote control enabled, as this is necessary for fullscreen image previews and terminal auto-scaling to fit all images.  
 - Run the command:  
@@ -11,7 +11,7 @@ Refer to [Installation](https://github.com/5hubham5ingh/WallWiz/blob/dev/docs/In
 - WallWiz will then display the wallpapers in a grid within the terminal, allowing you to select a wallpaper.  
 - The selected wallpaper will be applied, along with the corresponding application themes.  
 
-Refer to [Usage](https://github.com/5hubham5ingh/WallWiz/blob/dev/docs/Usage.md) for more information on additional features and usage instructions.
+Refer to [Usage](https://github.com/5hubham5ingh/WallWiz/wiki/Usage) for more information on additional features and usage instructions.
 
 ## FAQ
 
