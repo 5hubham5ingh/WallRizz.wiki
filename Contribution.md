@@ -1,6 +1,4 @@
-# Contribution
-
-Contributions are always welcome! Feel free to submit a pull request to improve WallWiz by adding extension scripts, wallpapers, or refining the core code.
+Contributions are always welcome! Feel free to submit a pull request, on dev branch, to improve WallWiz by adding extension scripts, wallpapers, or refining the core code.
 
 ## Extension Scripts
 
