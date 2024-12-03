@@ -9,10 +9,11 @@ WallWiz (wallpaper wizard) is terminal based wallpaper and system theme manager 
 
 ---
 
-**[<kbd> <br> Install <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/blob/dev/docs/Installation.md)** 
-**[<kbd> <br> Setup <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/blob/dev/docs/Setup.md)** 
-**[<kbd> <br> Usage <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/blob/dev/docs/Usage.md)** 
-**[<kbd> <br> Extensions <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/blob/dev/docs/Usage.md)**
+**[<kbd> <br> Install <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/Installation)** 
+**[<kbd> <br> Setup <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/Setup)** 
+**[<kbd> <br> Usage <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/Usage)** 
+**[<kbd> <br> Extensions <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/Extensions)**
+**[<kbd> <br> Wallpapers <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/Contribution#wallpaper-repositories)** 
 
 ---
 
