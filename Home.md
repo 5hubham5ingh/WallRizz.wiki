@@ -9,13 +9,13 @@ WallWiz (wallpaper wizard) is terminal based wallpaper and system theme manager 
 
 ---
 
-**[<kbd> <br> Install <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/Installation)** 
-**[<kbd> <br> Setup <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/Setup)** 
-**[<kbd> <br> Usage <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/Usage)** 
-**[<kbd> <br> Extensions <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/Extensions)** 
+**[<kbd> <br> Install <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/1.-Installation)** 
+**[<kbd> <br> Setup <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/2.-Setup)** 
+**[<kbd> <br> Usage <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/3.-Usage)** 
+**[<kbd> <br> Extensions <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/4.-Extensions)** 
 
-**[<kbd> <br> Wallpapers <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/Contribution#wallpaper-repositories)** 
-**[<kbd> <br> Contribution <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/Contribution)** 
+**[<kbd> <br> Wallpapers <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/5.-Contribution#wallpaper-repositories)** 
+**[<kbd> <br> Contribution <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/5.-Contribution)** 
 
 ---
 
