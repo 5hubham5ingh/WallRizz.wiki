@@ -21,24 +21,3 @@ WallWiz (wallpaper wizard) is terminal based wallpaper and system theme manager 
 
 <br>
 </div>
-
-# Features
-
-- **Wallpaper Selection**: Choose your wallpaper from a grid menu in the
-  terminal.
-- **Theme Generation and Application**: Automatically generates and applies
-  themes based on the chosen wallpaper to different applications.
-- **Online Wallpaper Browsing**: Browse wallpapers online directly from your terminal
-  and download them to the specified wallpaper directory.
-- **Extensible with Scripts**: You can write custom scripts in JavaScript for
-  theme generation and wallpaper application.
-- **Built-in Color Manipulation Library**: Offers a comprehensive set of tools for precise color adjustments, gradients, and palettes, enabling the generation of excellent application themes.
-- **Lightweight**: Built using QuickJS for the fastest startup and smallest executable, resulting in minimal system resource consumption while also facilitating extension support.
-
-# Gallery
-
-https://github.com/user-attachments/assets/26a494b5-0457-4bbf-b44e-c1f34410b3f2
-
-# Thanks
-- [ctn-malone](https://github.com/ctn-malone/qjs-ext-lib) for QuickJs extension.
-- [Brian Grinstead](https://github.com/bgrins/TinyColor) for tinycolor.js
