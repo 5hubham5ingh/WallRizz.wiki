@@ -1,12 +1,11 @@
+
+<br>
+
+<br>
+
 <div align = center>
 
-![wallrizz](https://github.com/user-attachments/assets/5bfc04f8-bbe9-4cef-a411-3763c88b3908)
-
-WallRizz is terminal based wallpaper and system theme manager for linux.
-<br>
-<br>
-
----
+![wallrizz](https://github.com/user-attachments/assets/e0aecd9a-4605-4545-9c7c-fd16a82f1597)
 
 **[<kbd> <br> Install <br> </kbd>](https://github.com/5hubham5ingh/WallRizz/wiki/1.-Installation)** 
 **[<kbd> <br> Setup <br> </kbd>](https://github.com/5hubham5ingh/WallRizz/wiki/2.-Setup)** 
@@ -16,9 +15,6 @@ WallRizz is terminal based wallpaper and system theme manager for linux.
 **[<kbd> <br> Wallpapers <br> </kbd>](https://github.com/5hubham5ingh/WallRizz/wiki/5.-Contribution#wallpaper-repositories)** 
 **[<kbd> <br> Contribution <br> </kbd>](https://github.com/5hubham5ingh/WallRizz/blob/main/CONTRIBUTING.md)** 
 
----
-
-<br>
 </div>
 
 # Workflow Overview
