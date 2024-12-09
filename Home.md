@@ -2,9 +2,6 @@
 
 ![wallrizz](https://github.com/user-attachments/assets/5bfc04f8-bbe9-4cef-a411-3763c88b3908)
 
-</div>
-
-<div align = center>
 WallRizz is terminal based wallpaper and system theme manager for linux.
 <br>
 <br>
