@@ -11,13 +11,13 @@ WallRizz is terminal based wallpaper and system theme manager for linux.
 
 ---
 
-**[<kbd> <br> Install <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/1.-Installation)** 
-**[<kbd> <br> Setup <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/2.-Setup)** 
-**[<kbd> <br> Usage <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/3.-Usage)** 
-**[<kbd> <br> Extensions <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/4.-Extensions)** 
+**[<kbd> <br> Install <br> </kbd>](https://github.com/5hubham5ingh/WallRizz/wiki/1.-Installation)** 
+**[<kbd> <br> Setup <br> </kbd>](https://github.com/5hubham5ingh/WallRizz/wiki/2.-Setup)** 
+**[<kbd> <br> Usage <br> </kbd>](https://github.com/5hubham5ingh/WallRizz/wiki/3.-Usage)** 
+**[<kbd> <br> Extensions <br> </kbd>](https://github.com/5hubham5ingh/WallRizz/wiki/4.-Extensions)** 
 
-**[<kbd> <br> Wallpapers <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/wiki/5.-Contribution#wallpaper-repositories)** 
-**[<kbd> <br> Contribution <br> </kbd>](https://github.com/5hubham5ingh/WallWiz/blob/main/CONTRIBUTING.md)** 
+**[<kbd> <br> Wallpapers <br> </kbd>](https://github.com/5hubham5ingh/WallRizz/wiki/5.-Contribution#wallpaper-repositories)** 
+**[<kbd> <br> Contribution <br> </kbd>](https://github.com/5hubham5ingh/WallRizz/blob/main/CONTRIBUTING.md)** 
 
 ---
 
@@ -43,7 +43,7 @@ graph TD
   D1 --> E1[Extract and Cache Colors from Cached Wallpaper 1]
   D2 --> E2[Extract and Cache Colors from Cached Wallpaper 2]
   D3 --> E3[Extract and Cache Colors from Cached Wallpaper 3]
-  E1 --> F[Load List of Extension Scripts from ~/.config/WallWiz/themeExtensionScripts/]
+  E1 --> F[Load List of Extension Scripts from ~/.config/WallRizz/themeExtensionScripts/]
   E2 --> F
   E3 --> F
 
@@ -66,7 +66,7 @@ graph TD
   K --> L[User Interacts with Grid and Selects Wallpaper]
 
   %% Set Wallpaper
-  L --> M[Set Wallpaper using setWallpaper Function from ~/.config/WallWiz/]
+  L --> M[Set Wallpaper using setWallpaper Function from ~/.config/WallRizz/]
   M --> N[System's Wallpaper Updated with Selected File Path]
 
   %% Parallel Theme Application
