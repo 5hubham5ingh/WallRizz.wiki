@@ -1,9 +1,11 @@
+<div align = center>
 
-![ww](https://github.com/user-attachments/assets/a2b79672-8186-4d78-a040-f966afa7bb0a)
+![wallrizz](https://github.com/user-attachments/assets/5bfc04f8-bbe9-4cef-a411-3763c88b3908)
 
+</div>
 
 <div align = center>
-WallWiz (wallpaper wizard) is terminal based wallpaper and system theme manager for linux.
+WallRizz is terminal based wallpaper and system theme manager for linux.
 <br>
 <br>
 
