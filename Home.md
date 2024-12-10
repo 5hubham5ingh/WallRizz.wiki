@@ -76,10 +76,10 @@ Write or edit theming scripts for various applications. Quickly create an extens
      ```bash
      WallRizz --test
      ```  
-     *Generates a basic extension template for customization.*  
+     *Generates a basic extension template, if it does not exists, for customization.*  
 
 2. Add Custom Scripts:  
-   - Edit the generated script to include specific theming logic for your applications.  
+   - Edit the generated script to include specific theming logic and wallpaper application options for your applications and wallpaper daemon, respectively.  
 
 ---
 
@@ -101,7 +101,7 @@ WallRizz offers unparalleled customization with its built-in **ColorJs** library
      *Extracts 16 dominant colors from the wallpaper using ImageMagick.*  
 
 2. **Refine Theme Colors**:  
-   - Use the built-in **ColorJs** library for precise adjustments and fine-tuning. This ensures your themes are both aesthetically pleasing and harmonized with your wallpaper.  
+   - Use the built-in [ColorJs](https://github.com/5hubham5ingh/WallRizz/wiki/colors) library for precise adjustments and fine-tuning. This ensures your themes are both aesthetically pleasing and harmonized with your wallpaper.  
 
 These features empower you to have complete control over your application's theme aesthetics.
 
