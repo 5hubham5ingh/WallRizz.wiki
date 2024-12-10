@@ -83,28 +83,27 @@ Write or edit theming scripts for various applications. Quickly create an extens
 
 ---
 
-## **Built-in Color Manipulation Library**  
-Offers a range of tools for precise color adjustments, gradients, and palettes, ensuring highly customizable themes.  
+## **Finest Level of Control Over Colors and Themes**  
+
+WallRizz offers unparalleled customization with its built-in **ColorJs** library and support for custom color generation backends. These tools enable seamless creation of gradients, palettes, and highly refined themes tailored to individual preferences.  
 
 ### **Features**:  
-- Generate gradients or custom palettes directly from your wallpaper.  
-- Extract colors using the `-c` or `--color-backend` flag.  
+- Generate gradients and palettes directly from your wallpaper for cohesive theming.  
+- Define a custom color extraction backend using the `-c` or `--color-backend` flag to suit your specific needs.  
 
 ### **How to Use**:  
-1. Adjust Color Settings:  
+1. **Set a Custom Color Backend**:  
+   - Customize color extraction with your preferred tool or command.  
    - Example:  
      ```bash
      WallRizz -c "magick {} -format %c -define histogram:method=kmeans -colors 16 histogram:info:"
      ```  
-     *Extracts 16 key colors from the wallpaper using ImageMagick.*  
+     *Extracts 16 dominant colors from the wallpaper using ImageMagick.*  
 
----
+2. **Refine Theme Colors**:  
+   - Use the built-in **ColorJs** library for precise adjustments and fine-tuning. This ensures your themes are both aesthetically pleasing and harmonized with your wallpaper.  
 
-### Example Usage:  
-```bash
-WallRizz -i -d ~/Pictures
-```  
-*Enable verbose logs for debugging while running WallRizz in lightweight mode.*  
+These features empower you to have complete control over your application's theme aesthetics.
 
 ---
 
@@ -133,6 +132,8 @@ WallRizz -i -d ~/Pictures
    WallRizz -n -d ~/Pictures
    ```  
    *Suppresses desktop notifications for a distraction-free experience.*  
+
+See [Usage](https://github.com/5hubham5ingh/WallRizz/wiki/3.-Usage-Guide) for more.
 
 ---
 
@@ -172,10 +173,10 @@ graph TD
   I1 --> J[Cache All Theme Configurations]
   I2 --> J
   I3 --> J
-  J --> K[Display Grid UI with Cached Wallpapers in Terminal]
+  J --> K[Display UI with Cached Wallpapers in Terminal]
 
   %% User Selection
-  K --> L[User Interacts with Grid and Selects Wallpaper]
+  K --> L[User Interacts with UI and Selects Wallpaper]
 
   %% Set Wallpaper
   L --> M[Set Wallpaper using setWallpaper Function from ~/.config/WallRizz/]
