@@ -1,8 +1,140 @@
-<div align = center>
 
-![wallrizz](https://github.com/user-attachments/assets/e0aecd9a-4605-4545-9c7c-fd16a82f1597)
+# WallRizz is a terminal-based tool designed to make wallpaper and theme management simple, customizable, and efficient.  
 
-</div>
+## **Wallpaper Selection**  
+Choose your wallpaper from a grid or list menu in the terminal, making it easy to find and apply your favorite backgrounds.  
+
+### **How to Use**:  
+1. **Grid View**:  
+   - Run `WallRizz -e` to enable grid mode for browsing wallpapers in a fixed-size grid.  
+   - Example:  
+     ```bash
+     WallRizz -e -d ~/Pictures
+     ```  
+     *This will display wallpapers in a 4x4 grid layout from the specified directory.*  
+
+2. **List View**:  
+   - Use the `-z` or `--preview-mode` flag to set the mode to `list`.  
+   - Example:  
+     ```bash
+     WallRizz -z list -d ~/Pictures
+     ```  
+     *This displays wallpapers in a list format, offering quick navigation.*  
+
+---
+
+## **Theme Generation and Application**  
+Automatically generates themes based on your selected wallpaper and applies them to supported applications for a cohesive look.  
+
+### **How to Use**:  
+1. Apply a Light Theme:  
+   - Use the `-l` or `--light-theme` flag.  
+   - Example:  
+     ```bash
+     WallRizz -l -d ~/Pictures/wallpapers
+     ```  
+     *Applies a wallpaper and enables a light theme.*  
+
+2. Automate Theme Changes:  
+   - Create conditions using JavaScript.  
+   - Example:  
+     ```bash
+     WallRizz -v 3600000 -f "(globalThis.USER_ARGUMENTS ??= {})['enableLightTheme'] = ((h) => h >= 6 && h < 18)(new Date().getHours())"
+     ```  
+     *Automatically applies a light or dark theme based on the time of day.*  
+
+---
+
+## **Online Wallpaper Browsing**  
+Browse wallpapers from popular repositories directly in the terminal and download them to your designated wallpaper directory.  
+
+### **How to Use**:  
+1. Browse and Download:  
+   - Use the `-b` or `--browse` flag along with repository URLs.  
+   - Example:  
+     ```bash
+     WallRizz -b -u https://github.com/5hubham5ingh/WallRizz/tree/wallpapers
+     ```  
+     *Fetches wallpapers from the specified repository.*  
+
+2. Multiple Repositories:  
+   - Provide multiple URLs separated by `;`.  
+   - Example:  
+     ```bash
+     WallRizz -b -u https://github.com/D3Ext/aesthetic-wallpapers/tree/main/images;https://github.com/5hubham5ingh/WallRizz/tree/wallpapers
+     ```  
+
+---
+
+## **Extensible with Scripts**  
+Write or edit theming scripts for various applications. Quickly create an extension template to streamline the process.  
+
+### **How to Use**:  
+1. Create a Template:  
+   - Use the `--test` flag to test new extensions.  
+   - Example:  
+     ```bash
+     WallRizz --test
+     ```  
+     *Generates a basic extension template for customization.*  
+
+2. Add Custom Scripts:  
+   - Edit the generated script to include specific theming logic for your applications.  
+
+---
+
+## **Built-in Color Manipulation Library**  
+Offers a range of tools for precise color adjustments, gradients, and palettes, ensuring highly customizable themes.  
+
+### **Features**:  
+- Generate gradients or custom palettes directly from your wallpaper.  
+- Extract colors using the `-c` or `--color-backend` flag.  
+
+### **How to Use**:  
+1. Adjust Color Settings:  
+   - Example:  
+     ```bash
+     WallRizz -c "magick {} -format %c -define histogram:method=kmeans -colors 16 histogram:info:"
+     ```  
+     *Extracts 16 key colors from the wallpaper using ImageMagick.*  
+
+---
+
+### Example Usage:  
+```bash
+WallRizz -i -d ~/Pictures
+```  
+*Enable verbose logs for debugging while running WallRizz in lightweight mode.*  
+
+---
+
+## **Additional Examples**  
+
+1. **Random Wallpaper Selection**:  
+   ```bash
+   WallRizz -r -d ~/Pictures
+   ```  
+   *Applies a random wallpaper from the specified directory.*  
+
+2. **Enable Pagination**:  
+   ```bash
+   WallRizz -e -g 5x5 -d ~/Pictures
+   ```  
+   *Displays wallpapers in a 5x5 grid with pagination.*  
+
+3. **Set Interval for Wallpapers**:  
+   ```bash
+   WallRizz -v 60000 -d ~/Pictures
+   ```  
+   *Changes the wallpaper every 60 seconds.*  
+
+4. **Disable Notifications**:  
+   ```bash
+   WallRizz -n -d ~/Pictures
+   ```  
+   *Suppresses desktop notifications for a distraction-free experience.*  
+
+---
 
 # Workflow Overview
 
