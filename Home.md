@@ -1,4 +1,6 @@
 
+# Introduction
+
 WallRizz is a terminal-based tool designed to make wallpaper and theme management simple, customizable, and efficient.  
 
 ## **Wallpaper Selection**  
