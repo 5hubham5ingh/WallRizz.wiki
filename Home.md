@@ -6,8 +6,7 @@ WallRizz is a terminal-based tool designed to make wallpaper and theme managemen
 ## **Wallpaper Selection**  
 Choose your wallpaper from a grid or list menu in the terminal, making it easy to find and apply your favorite backgrounds.  
 
-### **How to Use**:  
-1. **Grid View**:  
+**1. Grid View**:  
    - Run `WallRizz -e` to enable grid mode for browsing wallpapers in a fixed-size grid.  
    - Example:  
      ```bash
@@ -15,7 +14,7 @@ Choose your wallpaper from a grid or list menu in the terminal, making it easy t
      ```  
      *This will display wallpapers in a 4x4 grid layout from the specified directory.*  
 
-2. **List View**:  
+**2. List View**:  
    - Use the `-z` or `--preview-mode` flag to set the mode to `list`.  
    - Example:  
      ```bash
@@ -28,8 +27,7 @@ Choose your wallpaper from a grid or list menu in the terminal, making it easy t
 ## **Theme Generation and Application**  
 Automatically generates themes based on your selected wallpaper and applies them to supported applications for a cohesive look.  
 
-### **How to Use**:  
-1. Apply a Light Theme:  
+**1. Apply a Light Theme**:  
    - Use the `-l` or `--light-theme` flag.  
    - Example:  
      ```bash
@@ -37,7 +35,7 @@ Automatically generates themes based on your selected wallpaper and applies them
      ```  
      *Applies a wallpaper and enables a light theme.*  
 
-2. Automate Theme Changes:  
+**2. Automate Theme Changes**:  
    - Create conditions using JavaScript.  
    - Example:  
      ```bash
@@ -50,8 +48,7 @@ Automatically generates themes based on your selected wallpaper and applies them
 ## **Online Wallpaper Browsing**  
 Browse wallpapers from popular repositories directly in the terminal and download them to your designated wallpaper directory.  
 
-### **How to Use**:  
-1. Browse and Download:  
+**1. Browse and Download**:  
    - Use the `-b` or `--browse` flag along with repository URLs.  
    - Example:  
      ```bash
@@ -59,7 +56,7 @@ Browse wallpapers from popular repositories directly in the terminal and downloa
      ```  
      *Fetches wallpapers from the specified repository.*  
 
-2. Multiple Repositories:  
+**2. Multiple Repositories**:  
    - Provide multiple URLs separated by `;`.  
    - Example:  
      ```bash
@@ -72,13 +69,16 @@ Browse wallpapers from popular repositories directly in the terminal and downloa
 Write or edit theming scripts for various applications. Quickly create an extension template to streamline the process.  
 
 ### Download pre-written extensions
-1. For downloading theme extensions
+
+**1. For downloading theme extensions**
 `WallRizz -t`
-2. For wallpaper daemon handler extensions
+
+**2. For wallpaper daemon handler extensions**
 `WallRizz -w`
 
 ### Write your own extension script
-1. Create a Template:  
+
+**1. Create a Template**:  
    - Use the `--test` flag to test new extensions.  
    - Example:  
      ```bash
@@ -86,7 +86,7 @@ Write or edit theming scripts for various applications. Quickly create an extens
      ```  
      *Generates a basic extension template, if it does not exists, for customization.*  
 
-2. Add Custom Scripts:  
+**2. Add Custom Scripts**:  
    - Edit the generated script to include specific theming logic and wallpaper application options for your applications and wallpaper daemon, respectively.  
 
 See [extensions section](https://github.com/5hubham5ingh/WallRizz/wiki/4.-Extensions) for more.
@@ -98,11 +98,10 @@ See [extensions section](https://github.com/5hubham5ingh/WallRizz/wiki/4.-Extens
 WallRizz offers unparalleled customization with its built-in **ColorJs** library and support for custom color generation backends. These tools enable seamless creation of gradients, palettes, and highly refined themes tailored to individual preferences.  
 
 ### **Features**:  
-- Generate gradients and palettes directly from your wallpaper for cohesive theming.  
-- Define a custom color extraction backend using the `-c` or `--color-backend` flag to suit your specific needs.  
+- Generate palettes directly from your wallpapers for cohesive theming.  
+- Define a custom color extraction back-end using the `-c` or `--color-backend` flag to suit your specific needs.  
 
-### **How to Use**:  
-1. **Set a Custom Color Backend**:  
+**1. Set a Custom Color Back-end**:  
    - Customize color extraction with your preferred tool or command.  
    - Example:  
      ```bash
@@ -110,7 +109,7 @@ WallRizz offers unparalleled customization with its built-in **ColorJs** library
      ```  
      *Extracts 16 dominant colors from the wallpaper using ImageMagick.*  
 
-2. **Refine Theme Colors**:  
+**2. Refine Theme Colors**:  
    - Use the built-in [ColorJs](https://github.com/5hubham5ingh/WallRizz/wiki/colors) library for precise adjustments and fine-tuning in the theme extension scripts. This ensures your themes are both aesthetically pleasing and harmonized with your wallpaper.  
 
 These features empower you to have complete control over your application's theme aesthetics.
@@ -119,25 +118,25 @@ These features empower you to have complete control over your application's them
 
 ## **Additional Examples**  
 
-1. **Random Wallpaper Selection**:  
+**1. Random Wallpaper Selection**:  
    ```bash
    WallRizz -r -d ~/Pictures
    ```  
    *Applies a random wallpaper from the specified directory.*  
 
-2. **Enable Pagination**:  
+**2. Enable Pagination**:  
    ```bash
    WallRizz -e -g 5x5 -d ~/Pictures
    ```  
    *Displays wallpapers in a 5x5 grid with pagination.*  
 
-3. **Set Interval for Wallpapers**:  
+**3. Set Interval for Wallpapers**:  
    ```bash
    WallRizz -v 60000 -d ~/Pictures
    ```  
    *Changes the wallpaper every 60 seconds.*  
 
-4. **Disable Notifications**:  
+**4. Disable Notifications**:  
    ```bash
    WallRizz -n -d ~/Pictures
    ```  
