@@ -110,7 +110,7 @@ WallRizz offers unparalleled customization with its built-in **ColorJs** library
      *Extracts 16 dominant colors from the wallpaper using ImageMagick.*  
 
 **2. Refine Theme Colors**:  
-   - Use the built-in [ColorJs](https://github.com/5hubham5ingh/WallRizz/wiki/colors) library for precise adjustments and fine-tuning in the theme extension scripts. This ensures your themes are both aesthetically pleasing and harmonized with your wallpaper.  
+   - Use the built-in [ColorJs](https://github.com/5hubham5ingh/WallRizz/wiki/5.-ColorJs) library for precise adjustments and fine-tuning in the theme extension scripts. This ensures your themes are both aesthetically pleasing and harmonized with your wallpaper.  
 
 These features empower you to have complete control over your application's theme aesthetics.
 
