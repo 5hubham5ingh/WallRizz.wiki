@@ -71,6 +71,7 @@ If you maintain a GitHub repository for wallpaper collections, you can add it to
 3. [**dh-wallpapers**](https://github.com/danihek/dh-wallpapers)
 4. [**Axenide's collection**](https://github.com/Axenide/wallpapers)
 5. [**JoydeepMallick's collection**](https://github.com/JoydeepMallick/Wallpapers.git)
+6. [JaKooLit's wallpaper-bank](https://github.com/JaKooLit/Wallpaper-Bank/tree/main/wallpapers)
 
 In order to browse wallpapers from these repositories, run
 ```bash
