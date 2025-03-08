@@ -66,18 +66,20 @@ Browse wallpapers from popular repositories directly in the terminal and downloa
 
 If you maintain a GitHub repository for wallpaper collections, you can add it to this list for others to explore:
 
-1. [**Aesthetic Wallpapers by D3Ext**](https://github.com/D3Ext/aesthetic-wallpapers)  
-2. [**Aesthetic Wallpapers by ronit18**](https://github.com/ronit18/Asthetic-Wallpapers)  
-3. [**dh-wallpapers**](https://github.com/danihek/dh-wallpapers)
-4. [**Axenide's collection**](https://github.com/Axenide/wallpapers)
-5. [**JoydeepMallick's collection**](https://github.com/JoydeepMallick/Wallpapers.git)
-6. [JaKooLit's wallpaper-bank](https://github.com/JaKooLit/Wallpaper-Bank/tree/main/wallpapers)
+1. [**Aesthetic Wallpapers by D3Ext**](https://github.com/D3Ext/aesthetic-wallpapers/tree/main/images)  
+2. [**Aesthetic Wallpapers by ronit18**](https://github.com/ronit18/Asthetic-Wallpapers/tree/main)  
+3. [**dh-wallpapers**](https://github.com/danihek/dh-wallpapers/tree/main)
+4. [**Axenide's collection**](https://github.com/Axenide/wallpapers/tree/main)
+5. [**JoydeepMallick's collection**](https://github.com/JoydeepMallick/Wallpapers/tree/main)
+6. [**JaKooLit's wallpaper-bank**](https://github.com/JaKooLit/Wallpaper-Bank/tree/main/wallpapers)
 
 In order to browse wallpapers from these repositories, run
 ```bash
 WallRizz -u "url1 ; url2 ; url3"
 ```
-**Note:** You should add a Github api key in WallRizz otherwise github limits api calls to fetch and preview wallpapers from the repositories.
+**Note:** 
+- You should add a Github api key in WallRizz otherwise github limits api calls to fetch and preview wallpapers from the repositories.
+- `fzf` and `curl` are required to fetch and filter the wallpapers for browsing.
 
 Also, checkout the [web version](https://5hubham5ingh.github.io/WallRizz/) of wallpapers browsing app.
 
